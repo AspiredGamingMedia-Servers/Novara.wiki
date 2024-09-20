@@ -1,0 +1,1 @@
+Novara is a mountainous terrain blanketed by dense forests and scattered with abandoned military compounds. Steeped in dark lore, every shadow in this rugged landscape hides secrets and perils that test the mettle of even the bravest survivors.
